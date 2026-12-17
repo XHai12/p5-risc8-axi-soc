@@ -1,0 +1,5 @@
+*:Zone.Identifier
+runs/*
+!runs/run_100mhz_setup/
+runs/run_100mhz_setup/*
+!runs/run_100mhz_setup/final/

@@ -1,0 +1,33 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Sun Dec 13 17:48:27 2026
+[*]
+[dumpfile] "/home/xhai/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[dumpfile_mtime] "Wed Dec  9 17:49:35 2026"
+[dumpfile_size] 2603449
+[savefile] "/home/xhai/p5-risc8-axi-soc/waveforms/uart_rx.gtkw"
+[timestart] 31200000
+[size] 1000 600
+[pos] -1 -1
+*-19.939318 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 118
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@28
+tb_soc.clk
+tb_soc.uart_rx
+tb_soc.dut.u_uart.u_rx.rx_meta
+tb_soc.dut.u_uart.u_rx.rx_sync
+tb_soc.dut.u_uart.u_rx.state[1:0]
+@22
+tb_soc.dut.u_uart.u_rx.shreg[7:0]
+tb_soc.dut.u_uart.u_rx.data[7:0]
+@28
+tb_soc.dut.u_uart.u_rx.done
+@22
+tb_soc.dut.u_uart.rx_buf[7:0]
+@28
+tb_soc.dut.u_uart.rx_valid
+[pattern_trace] 1
+[pattern_trace] 0

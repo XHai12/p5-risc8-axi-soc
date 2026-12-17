@@ -1,0 +1,31 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Sun Dec 13 16:36:31 2026
+[*]
+[dumpfile] "/home/xhai/p5-risc8-axi-soc/sim/tb_soc.vcd"
+[dumpfile_mtime] "Wed Dec  9 17:49:35 2026"
+[dumpfile_size] 2603449
+[savefile] "/home/xhai/p5-risc8-axi-soc/waveforms/axi_read.gtkw"
+[timestart] 11110000
+[size] 1000 600
+[pos] -1 -1
+*-15.737806 11195000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 297
+[signals_width] 126
+[sst_expanded] 1
+[sst_vpaned_height] 157
+@28
+tb_soc.clk
+@22
+tb_soc.dut.araddr[31:0]
+@28
+tb_soc.dut.arvalid
+tb_soc.dut.arready
+@22
+tb_soc.dut.rdata[31:0]
+@28
+tb_soc.dut.rresp[1:0]
+tb_soc.dut.rvalid
+tb_soc.dut.rready
+[pattern_trace] 1
+[pattern_trace] 0
